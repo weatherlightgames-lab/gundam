@@ -1,1 +1,11 @@
-{"imagens": {"banner": {"src": "/img/banner.webp", "foco": "50% 28%"}}}
+{
+ "imagens": {
+  "banner": {
+   "src": "/img/banner.webp",
+   "foco": "50% 28%"
+  }
+ },
+ "destaques": [
+  "freedom-ascension-deck-build-box-sc01"
+ ]
+}
