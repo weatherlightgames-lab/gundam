@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gundam.weatherlightgames.pt/sitemap.xml

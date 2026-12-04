@@ -1,0 +1,41 @@
+name: Gerar site
+# De hora a hora (e à mão): lê o catálogo Gundam que o bot das novidades junta e os eventos do calendário, e volta a gerar o site.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["config.json", "img/**"]
+permissions:
+  contents: write
+concurrency:
+  group: gerar
+  cancel-in-progress: false
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/checkout@v4
+        with:
+          repository: weatherlightgames-lab/novidades
+          path: _nov
+      - uses: actions/checkout@v4
+        with:
+          repository: weatherlightgames-lab/calendario
+          path: _cal
+      - name: Gerar páginas
+        run: python3 _nov/bot/gundam_site.py --saida . --cal _cal
+      - name: Publicar
+        run: |
+          rm -rf _nov _cal
+          git config user.name "Weatherlight Bot"
+          git config user.email "noreply@github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -qm "Gundam: $(date -u +%F\ %H:%M)"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && { sleep 60; python3 scripts/indexnow.py https://gundam.weatherlightgames.pt; break; }; sleep 5; done
+          fi
