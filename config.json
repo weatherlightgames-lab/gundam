@@ -3,6 +3,10 @@
   "banner": {
    "src": "/img/banner.webp",
    "foco": "50% 36%"
+  },
+  "guia": {
+   "src": "/img/guia.webp",
+   "foco": "50% 58%"
   }
  },
  "destaques": [
