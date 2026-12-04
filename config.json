@@ -15,6 +15,10 @@
   "cartas": {
    "src": "/img/cartas.webp",
    "foco": "38% 60%"
+  },
+  "assemble": {
+   "src": "/img/assemble.webp",
+   "foco": "50% 62%"
   }
  },
  "destaques": [
