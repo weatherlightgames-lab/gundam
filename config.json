@@ -11,6 +11,10 @@
   "gunpla": {
    "src": "/img/gunpla.webp",
    "foco": "50% 30%"
+  },
+  "cartas": {
+   "src": "/img/cartas.webp",
+   "foco": "38% 60%"
   }
  },
  "destaques": [
