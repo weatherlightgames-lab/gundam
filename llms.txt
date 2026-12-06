@@ -8,16 +8,16 @@
 ## Páginas
 
 - [Gundam em Évora](https://gundam.weatherlightgames.pt/)
-- [Gunpla em Évora, por grau](https://gundam.weatherlightgames.pt/gunpla/): 70 kits em stock
+- [Gunpla em Évora, por grau](https://gundam.weatherlightgames.pt/gunpla/): 69 kits em stock
 - [Entry Grade (EG)](https://gundam.weatherlightgames.pt/gunpla/entry-grade/): 1/144, iniciante, 2 em stock
-- [High Grade (HG)](https://gundam.weatherlightgames.pt/gunpla/hg/): 1/144, iniciante a intermédio, 64 em stock
+- [High Grade (HG)](https://gundam.weatherlightgames.pt/gunpla/hg/): 1/144, iniciante a intermédio, 63 em stock
 - [Real Grade (RG)](https://gundam.weatherlightgames.pt/gunpla/rg/): 1/144, intermédio, 0 em stock
 - [Master Grade (MG)](https://gundam.weatherlightgames.pt/gunpla/mg/): 1/100, intermédio a avançado, 2 em stock
 - [Perfect Grade (PG)](https://gundam.weatherlightgames.pt/gunpla/pg/): 1/60, avançado, 0 em stock
 - [SD Gundam (SD)](https://gundam.weatherlightgames.pt/gunpla/sd/): sem escala, iniciante, 1 em stock
 - [GQuuuuuuX](https://gundam.weatherlightgames.pt/series/gquuuuuux/): 10 produtos
 - [Gundam Build](https://gundam.weatherlightgames.pt/series/build/): 5 produtos
-- [The Witch from Mercury](https://gundam.weatherlightgames.pt/series/witch-from-mercury/): 5 produtos
+- [The Witch from Mercury](https://gundam.weatherlightgames.pt/series/witch-from-mercury/): 4 produtos
 - [Iron-Blooded Orphans](https://gundam.weatherlightgames.pt/series/iron-blooded-orphans/): 5 produtos
 - [Gundam 00](https://gundam.weatherlightgames.pt/series/gundam-00/): 2 produtos
 - [Gundam Wing](https://gundam.weatherlightgames.pt/series/wing/): 9 produtos
