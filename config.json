@@ -65,6 +65,10 @@
   "universal-century": {
    "src": "/img/universal-century.webp",
    "foco": "50% 40%"
+  },
+  "prendas": {
+   "src": "/img/prendas.webp",
+   "foco": "55% 35%"
   }
  },
  "destaques": [
