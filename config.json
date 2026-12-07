@@ -6,11 +6,12 @@
   },
   "guia": {
    "src": "/img/guia.webp",
-   "foco": "50% 58%"
+   "foco": "50% 58%",
+   "credito": "Fotografia: Carolina Galvão"
   },
   "gunpla": {
    "src": "/img/gunpla.webp",
-   "foco": "50% 30%"
+   "foco": "50% 0%"
   },
   "cartas": {
    "src": "/img/cartas.webp",
@@ -27,9 +28,40 @@
   "ver": {
    "src": "/img/ver.webp",
    "foco": "50% 22%"
+  },
+  "glossario": {
+   "src": "/img/glossario.webp",
+   "foco": "50% 40%",
+   "credito": "Imagem: © Sunrise"
   }
  },
  "destaques": [
   "freedom-ascension-deck-build-box-sc01"
+ ],
+ "workshop": [
+  {
+   "src": "/img/workshop/1.webp",
+   "alt": "Instruções e grelhas de peças do Entry Grade Wing Gundam"
+  },
+  {
+   "src": "/img/workshop/2.webp",
+   "alt": "O tronco do Wing Gundam já montado"
+  },
+  {
+   "src": "/img/workshop/3.webp",
+   "alt": "Montagem passo a passo, peça a peça"
+  },
+  {
+   "src": "/img/workshop/4.webp",
+   "alt": "Grelhas de peças coloridas e instruções"
+  },
+  {
+   "src": "/img/workshop/5.webp",
+   "alt": "A montar sem cola nem ferramentas"
+  },
+  {
+   "src": "/img/workshop/6.webp",
+   "alt": "Gunpla montados no fim do workshop"
+  }
  ]
 }
