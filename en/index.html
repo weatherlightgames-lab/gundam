@@ -281,5 +281,6 @@ main a:not(.card),footer a{color:var(--link)}
     <p class="close hor">🕒 Opening hours: Wednesday and Friday 3 pm – 11 pm · Thursday, Saturday and Sunday 3 pm – 8:30 pm · Closed on Monday and Tuesday</p></div>
 </footer>
 <script>document.querySelectorAll('.ph.sl').forEach(ph=>{const im=[...ph.querySelectorAll('img')],dt=[...ph.querySelectorAll('.dots u')];let i=0,t=null,x=null,sw=false;const ir=n=>{i=(n+im.length)%im.length;im.forEach((m,k)=>m.classList.toggle('on',k===i));dt.forEach((m,k)=>m.classList.toggle('on',k===i))};ir(0);const card=ph.closest('.np');card.addEventListener('mouseenter',()=>{ir(1);t=setInterval(()=>ir(i+1),1100)});card.addEventListener('mouseleave',()=>{clearInterval(t);ir(0)});ph.addEventListener('touchstart',e=>{x=e.touches[0].clientX;sw=false},{passive:true});ph.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>30){sw=true;ir(i+(d<0?1:-1))}});ph.closest('a').addEventListener('click',e=>{if(sw){e.preventDefault();sw=false}})});</script>
+
 </body>
 </html>
