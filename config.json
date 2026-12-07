@@ -33,6 +33,38 @@
    "src": "/img/glossario.webp",
    "foco": "50% 40%",
    "credito": "Imagem: © Sunrise"
+  },
+  "gquuuuuux": {
+   "src": "/img/gquuuuuux.webp",
+   "foco": "50% 35%"
+  },
+  "build": {
+   "src": "/img/build.webp",
+   "foco": "50% 35%"
+  },
+  "witch-from-mercury": {
+   "src": "/img/witch-from-mercury.webp",
+   "foco": "50% 38%"
+  },
+  "iron-blooded-orphans": {
+   "src": "/img/iron-blooded-orphans.webp",
+   "foco": "50% 52%"
+  },
+  "gundam-00": {
+   "src": "/img/gundam-00.webp",
+   "foco": "50% 25%"
+  },
+  "wing": {
+   "src": "/img/wing.webp",
+   "foco": "50% 30%"
+  },
+  "seed": {
+   "src": "/img/seed.webp",
+   "foco": "50% 25%"
+  },
+  "universal-century": {
+   "src": "/img/universal-century.webp",
+   "foco": "50% 40%"
   }
  },
  "destaques": [
