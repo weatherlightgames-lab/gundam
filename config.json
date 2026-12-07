@@ -19,6 +19,14 @@
   "assemble": {
    "src": "/img/assemble.webp",
    "foco": "50% 62%"
+  },
+  "ferramentas": {
+   "src": "/img/ferramentas.webp",
+   "foco": "50% 50%"
+  },
+  "ver": {
+   "src": "/img/ver.webp",
+   "foco": "50% 22%"
   }
  },
  "destaques": [
