@@ -8,9 +8,9 @@
 ## Páginas
 
 - [Gundam em Évora](https://gundam.weatherlightgames.pt/)
-- [Gunpla em Évora, por grau](https://gundam.weatherlightgames.pt/gunpla/): 73 kits em stock
+- [Gunpla em Évora, por grau](https://gundam.weatherlightgames.pt/gunpla/): 75 kits em stock
 - [Entry Grade (EG)](https://gundam.weatherlightgames.pt/gunpla/entry-grade/): 1/144, iniciante, 1 em stock
-- [High Grade (HG)](https://gundam.weatherlightgames.pt/gunpla/hg/): 1/144, iniciante a intermédio, 68 em stock
+- [High Grade (HG)](https://gundam.weatherlightgames.pt/gunpla/hg/): 1/144, iniciante a intermédio, 70 em stock
 - [Real Grade (RG)](https://gundam.weatherlightgames.pt/gunpla/rg/): 1/144, intermédio, 0 em stock
 - [Master Grade (MG)](https://gundam.weatherlightgames.pt/gunpla/mg/): 1/100, intermédio a avançado, 2 em stock
 - [Perfect Grade (PG)](https://gundam.weatherlightgames.pt/gunpla/pg/): 1/60, avançado, 0 em stock
@@ -19,11 +19,11 @@
 - [Gundam Build](https://gundam.weatherlightgames.pt/series/build/): 5 produtos
 - [The Witch from Mercury](https://gundam.weatherlightgames.pt/series/witch-from-mercury/): 4 produtos
 - [Iron-Blooded Orphans](https://gundam.weatherlightgames.pt/series/iron-blooded-orphans/): 5 produtos
-- [Gundam 00](https://gundam.weatherlightgames.pt/series/gundam-00/): 2 produtos
+- [Gundam 00](https://gundam.weatherlightgames.pt/series/gundam-00/): 3 produtos
 - [Gundam Wing](https://gundam.weatherlightgames.pt/series/wing/): 9 produtos
 - [Gundam SEED](https://gundam.weatherlightgames.pt/series/seed/): 13 produtos
 - [Reconguista in G](https://gundam.weatherlightgames.pt/series/g-reconguista/): 2 produtos
-- [Universal Century](https://gundam.weatherlightgames.pt/series/universal-century/): 17 produtos
+- [Universal Century](https://gundam.weatherlightgames.pt/series/universal-century/): 18 produtos
 - [O meu primeiro Gunpla](https://gundam.weatherlightgames.pt/primeiro-gunpla/): guia passo a passo
 - [Ferramentas e acabamentos](https://gundam.weatherlightgames.pt/ferramentas/)
 - [Gundam Card Game em Évora](https://gundam.weatherlightgames.pt/gundam-card-game/): eventos semanais (Pilot Lounge à sexta, Pilot Party ao sábado)
